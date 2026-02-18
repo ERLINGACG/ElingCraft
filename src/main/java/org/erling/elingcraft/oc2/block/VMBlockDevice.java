@@ -29,7 +29,7 @@ public class VMBlockDevice extends IdentityProxy<BlockEntity> implements VMDevic
         this.onMountedChanged = onMountedChanged;
     }
 
-    private VMMemoryAccess memoryAccess;
+//    private VMMemoryAccess memoryAccess;
 
     @Override
     public @NonNull VMDeviceLoadResult mount(@NonNull VMContext vmContext) {
